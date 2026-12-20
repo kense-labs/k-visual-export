@@ -1,7 +1,7 @@
 namespace visual_export;
 
 import std;
-import .internal.core;
+import .internal.visual_export_core;
 
 struct SvgExport {
     ok:              bool     = false,
@@ -24,7 +24,7 @@ fn export_svg(width: i64, height: i64, primitives: i64) -> SvgExport {
     if primitives < 0 || primitives > 10000 {
         return SvgExport { ok: false, rc: 2, .. };
     }
-    var res = SvgExport { ok: true, rc: 0, estimated_bytes: core::svg_overhead_bytes(primitives), .. };
+    var res = SvgExport { ok: true, rc: 0, estimated_bytes: visual_export_core::svg_overhead_bytes(primitives), .. };
     res.header = "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>";
     return res;
 }
