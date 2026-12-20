@@ -11,5 +11,9 @@ fn main() {
 
     let zero = visual_export::export_svg(0, 300, 5);
     assert(!zero.ok && zero.rc == 1);
+    assert(visual_export::export_diagnostic(0) == "ok");
+    assert(visual_export::export_diagnostic(1) == "invalid_svg_dimensions");
+    assert(visual_export::export_diagnostic(2) == "invalid_primitive_count");
+    assert(visual_export::export_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
