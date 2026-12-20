@@ -1,0 +1,8 @@
+{
+  "scope": "矢量图表 SVG 封装导出器，生成带 `viewBox` 尺寸声明的标准 SVG 头并校验画布非零宽高与图元计数上限。",
+  "domain": "SVG 宽高与图元数量组合共 36 组矢量导出验证。",
+  "mutant": [
+    "    if primitives < 0 || primitives > 10000 {",
+    "    if primitives < -100 || primitives > 10000 {"
+  ]
+}
