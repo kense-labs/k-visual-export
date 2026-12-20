@@ -1,6 +1,6 @@
 # k-visual-export
 
-K1380 · 矢量图表导出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1380 · 矢量图表导出 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 矢量图表 SVG 封装导出器，生成带 `viewBox` 尺寸声明的标准 SVG 头并校验画布非零宽高与图元计数上限。
 
@@ -11,7 +11,7 @@ K1380 · 矢量图表导出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_export;`：
 
 ```sh
-k add kense-labs/k-visual-export --version "^0.1.0"
+k add kense-labs/k-visual-export --version "^0.1.1"
 k lock
 k audit
 ```
